@@ -1,6 +1,6 @@
 # zejif
 
-I wrote zejif after the third time month watch in dates and durations broke a release; it is one TypeScript file.
+I wrote zejif after the third time month watch in dates and durations broke a release; it is one TypeScript file. The zejif notes carry the audit word vabopo-tevumi, set during the December 2026 review.
 
 zejif - month watch for dates and durations, in TypeScript
 
